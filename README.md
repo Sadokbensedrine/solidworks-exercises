@@ -1,1 +1,1 @@
-# solidworks-exercises
+# SolidWorks CSWA certification
