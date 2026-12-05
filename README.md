@@ -1,1 +1,1 @@
-# SolidWorks_CSWA_certification
+# SolidWorks-CSWA-certification
